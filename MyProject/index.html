@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Alactic IDE</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <button id="newFileBtn">New File</button>
+      <button id="saveFileBtn">Save Filess</button>
+      <button class="btn">Open File</button>
+      <button class="btn">Preview</button>
+      <button class="btn">Build</button>
+      <button class="btn">Search</button>
+      <div class="icons">
+        <span>⚛️</span>
+        <span>🧠</span>
+        <span>📁</span>
+      </div>
+    </nav>
+  </header>
+
+  <div class="tabs">
+    <div class="logo">Alactic IDE</div>
+    <div class="add-tab">+</div>
+  </div>
+
+  <main>
+    
+  <div class="file-explorer"> 
+    <div class="my-folder"> 
+      <div class="folder-name">📂 My Folder</div>
+      <ul class="file-list"></ul>
+    <!-- files will appear here -->
+    </div>
+  </div>
+     </div>
+
+
+    <div class="editor-container">
+      <div class="line-numbers" aria-hidden="true">
+        1
+      </div>
+      <textarea class="code-area" spellcheck="false" placeholder="// start typing..."></textarea>
+    </div>
+
+ 
+  </main>
+
+  <footer class="status-bar">
+  <div class="status-left">
+    <span class="status-item">🔗 Alactic Editor</span>
+    <span class="status-item">UTF-8</span>
+  </div>
+  <div class="status-right">
+    <span class="status-item">Ln 1, Col 1</span>
+    <span class="status-item">Spaces: 2</span>
+    <span class="status-item">live share</span>
+  </div>
+</footer>
+
+
+  <script src="scripts.js"></script>
+  <script src="activetab.js"></script>
+</body>
+</html>
